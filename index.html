@@ -1,0 +1,1326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arun Krishna Prakash | Full Stack Developer</title>
+
+    <meta name="description"
+        content="Portfolio of Arun Krishna Prakash, a Computer Science and Engineering graduate and Full Stack Developer skilled in Python, Django, React JS, JavaScript and MySQL.">
+
+    <meta name="keywords"
+        content="Arun Krishna Prakash, Full Stack Developer, Python Developer, Django, React JS, MySQL">
+
+    <meta name="author" content="Arun Krishna Prakash">
+
+    <meta name="theme-color" content="#FAFAFA">
+
+    <script>
+        (function () {
+            try {
+                const saved = localStorage.getItem("portfolio-theme");
+                const prefersDark = window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: dark)").matches;
+                const theme = saved || (prefersDark ? "dark" : "light");
+                document.documentElement.setAttribute("data-theme", theme);
+            } catch (e) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <link rel="icon" type="image/png" href="profile.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header" id="header">
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Arun<span>.</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" type="button"
+                    aria-label="Switch to dark mode" title="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="Arun%20Krishna%20Prakash%20.%20M%20%20Resume.pdf"
+                    class="nav-resume" download="Arun_Krishna_Prakash_M_Resume.pdf">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Resume</span>
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero section" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="availability">
+                        <span class="status-dot"></span>
+                        Open to opportunities
+                    </span>
+
+                    <p class="hero-intro">HELLO, I'M</p>
+
+                    <h1>
+                        Arun Krishna<br>
+                        <span>Prakash M</span>
+                    </h1>
+
+                    <h2>
+                        Full Stack <span>Developer</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I'm a Computer Science and Engineering graduate
+                        passionate about developing responsive web
+                        applications and building practical software
+                        solutions using modern technologies.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            View My Projects
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#experience" class="btn btn-outline">
+                            View Internship
+                            <i class="fa-solid fa-briefcase"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://github.com/Arunkrish7788"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/arun-krishna-prakash-"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="mailto:m.arunkrish077@gmail.com"
+                            aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image">
+
+                    <div class="image-decoration"></div>
+
+                    <img src="profile.png"
+                        alt="Arun Krishna Prakash - Full Stack Developer">
+
+                    <div class="profile-fallback" aria-hidden="true">
+                        <span class="fallback-initials">AK</span>
+                        <span class="fallback-role">Full Stack Developer</span>
+                    </div>
+
+                    <div class="floating-card">
+                        <i class="fa-solid fa-code"></i>
+                        <div>
+                            <strong>Developer</strong>
+                            <span>Building Digital Solutions</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="section about-section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET TO KNOW ME</span>
+                    <h2>About <span>Me</span></h2>
+                    <p>A little introduction about my background and interests.</p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-main">
+
+                        <h3>Passionate About Technology & Development</h3>
+
+                        <p>
+                            I am a Computer Science and Engineering graduate
+                            with a strong interest in Full Stack Development
+                            and web technologies.
+                        </p>
+
+                        <p>
+                            I have practical knowledge of Python, JavaScript,
+                            HTML, CSS, React JS, Django, Flask and MySQL.
+                            I enjoy developing web applications, working
+                            with databases and building solutions that
+                            address real-world problems.
+                        </p>
+
+                        <p>
+                            I am a quick learner who enjoys exploring new
+                            technologies, improving technical knowledge
+                            and contributing to innovative software solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="about-info">
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <span>Name</span>
+                                <strong>Arun Krishna Prakash M</strong>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <span>Qualification</span>
+                                <strong>B.E. Computer Science</strong>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span>Native Place</span>
+                                <strong>Tiruchendur, Tamil Nadu</strong>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <div>
+                                <span>Career Interest</span>
+                                <strong>Full Stack Development</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY EXPERTISE</span>
+                    <h2>Technical <span>Skills</span></h2>
+                    <p>Technologies and tools I use to build applications.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+                        <h3>Frontend Development</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>React JS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <h3>Backend Development</h3>
+                        <div class="skill-tags">
+                            <span>Django</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>Database</h3>
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <h3>Tools & Platforms</h3>
+                        <div class="skill-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-laptop"></i>
+                        </div>
+                        <h3>Development Concepts</h3>
+                        <div class="skill-tags">
+                            <span>Responsive Design</span>
+                            <span>Web Development</span>
+                            <span>Database Management</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTERNSHIP / EXPERIENCE SECTION ================= -->
+
+        <section class="section experience-section" id="experience">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">PRACTICAL EXPOSURE</span>
+                    <h2>Internship <span>Experience</span></h2>
+                    <p>Hands-on industry experience applying data and software skills.</p>
+                </div>
+
+                <div class="experience-list">
+
+                    <article class="experience-card">
+
+                        <div class="experience-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <div class="experience-details">
+
+                            <div class="experience-top">
+                                <span class="experience-date">
+                                    <i class="fa-regular fa-calendar"></i>
+                                    July 01, 2025 – August 01, 2025
+                                </span>
+                                <span class="experience-duration">1 Month</span>
+                            </div>
+
+                            <h3>Data Science Intern</h3>
+                            <h4>Roriri Software Solutions Private Limited</h4>
+                            <p class="experience-meta">ISO 9001-27001 Certified</p>
+
+                            <ul class="experience-points">
+                                <li>
+                                    Performed data preprocessing, cleaning, and visualization
+                                    using Python libraries including Pandas and Matplotlib.
+                                </li>
+                                <li>
+                                    Implemented web scraping techniques to gather and structure
+                                    relevant data for analysis projects.
+                                </li>
+                            </ul>
+
+                            <div class="experience-footer">
+                                <div class="skill-tags">
+                                    <span>Data Science</span>
+                                    <span>Python</span>
+                                    <span>Pandas</span>
+                                    <span>Matplotlib</span>
+                                    <span>Web Scraping</span>
+                                </div>
+
+                                <button type="button" class="btn-cert-link cert-trigger"
+                                    data-cert-src="internship-roriri-2025.jpeg"
+                                    data-cert-title="Internship Completion Certificate – Data Science"
+                                    data-cert-meta="Roriri Software Solutions Private Limited · July 01 – August 01, 2025">
+                                    <i class="fa-solid fa-certificate"></i>
+                                    View Certificate
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="experience-card">
+
+                        <div class="experience-icon">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+
+                        <div class="experience-details">
+
+                            <div class="experience-top">
+                                <span class="experience-date">
+                                    <i class="fa-regular fa-calendar"></i>
+                                    July 01, 2025 – July 31, 2025
+                                </span>
+                                <div class="experience-badges">
+                                    <span class="experience-mode">
+                                        <i class="fa-solid fa-globe"></i>
+                                        Online
+                                    </span>
+                                    <span class="experience-duration">1 Month</span>
+                                </div>
+                            </div>
+
+                            <h3>Mobile App Development Intern</h3>
+                            <h4>Hicup Innovations Pvt. Ltd.</h4>
+                            <p class="experience-meta">Remote / Online Internship &middot; Coimbatore, Tamil Nadu</p>
+
+                            <ul class="experience-points">
+                                <li>
+                                    Learned the mobile app development lifecycle, industry practices,
+                                    and UI/UX design fundamentals using Figma and FlutterFlow.
+                                </li>
+                                <li>
+                                    Gained exposure to Flutter frontend development, Firebase &amp; API
+                                    integration, database handling, app testing/debugging, and Play Store publishing.
+                                </li>
+                            </ul>
+
+                            <div class="experience-footer">
+                                <div class="skill-tags">
+                                    <span>Flutter</span>
+                                    <span>Firebase</span>
+                                    <span>FlutterFlow</span>
+                                    <span>Figma</span>
+                                    <span>APIs</span>
+                                </div>
+
+                                <button type="button" class="btn-cert-link cert-trigger"
+                                    data-cert-src="internship-hicup-2025.jpeg"
+                                    data-cert-title="Internship Certificate – Mobile App Development"
+                                    data-cert-meta="Hicup Innovations Pvt. Ltd. · Online · July 01 – July 31, 2025">
+                                    <i class="fa-solid fa-certificate"></i>
+                                    View Certificate
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION SECTION ================= -->
+
+        <section class="section education-section" id="education">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY QUALIFICATION</span>
+                    <h2>Education <span>Details</span></h2>
+                    <p>My academic background and educational journey.</p>
+                </div>
+
+                <div class="education-timeline">
+
+                    <div class="education-card">
+
+                        <div class="education-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <div class="education-details">
+
+                            <div class="education-top">
+                                <span class="education-year">2022 – 2026</span>
+                                <span class="education-status">Completed</span>
+                            </div>
+
+                            <h3>Bachelor of Engineering</h3>
+
+                            <h4>Computer Science and Engineering</h4>
+
+                            <p>V V College of Engineering</p>
+
+                            <p>Anna University</p>
+
+                            <div class="education-score">
+                                <strong>8.13 CGPA</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="education-card">
+
+                        <div class="education-icon">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+
+                        <div class="education-details">
+
+                            <div class="education-top">
+                                <span class="education-year">2022</span>
+                            </div>
+
+                            <h3>Higher Secondary Education</h3>
+
+                            <h4>Mathematics and Biology</h4>
+
+                            <p>Kamalavathi Senior Secondary School</p>
+
+                            <p>Central Board of Secondary Education</p>
+
+                            <div class="education-score">
+                                <strong>65.2%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="education-card">
+
+                        <div class="education-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div class="education-details">
+
+                            <div class="education-top">
+                                <span class="education-year">2020</span>
+                            </div>
+
+                            <h3>Secondary School Education</h3>
+
+                            <p>Kamalavathi Senior Secondary School</p>
+
+                            <p>Central Board of Secondary Education</p>
+
+                            <div class="education-score">
+                                <strong>55.4%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section class="section projects-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">MY WORK</span>
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>Detailed walkthroughs and screenshot galleries from my key builds.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- PROJECT 1 -->
+
+                    <article class="project-card" id="project-1">
+
+                        <div class="project-slider" data-slider="project-1" data-autoplay="4500"
+                            aria-label="AI-Powered Career Guidance System screenshots">
+
+                            <div class="project-number">01</div>
+
+                            <span class="project-award-badge">
+                                <i class="fa-solid fa-trophy"></i>
+                                Title Winner
+                            </span>
+
+                            <div class="slider-viewport">
+                                <div class="slider-track">
+                                    <div class="slider-slide" data-caption="CareerCompass Home & Overview">
+                                        <img src="career-guidance-home.png" alt="AI-Powered Career Guidance System – CareerCompass Home & Overview" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-brain"></i></span>
+                                            <strong>Slide 1 &middot; CareerCompass Home</strong>
+                                            <span>career-guidance-home.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="CareerCoach AI Assistant">
+                                        <img src="career-guidance-assistant.png" alt="AI-Powered Career Guidance System – CareerCoach AI Assistant" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-robot"></i></span>
+                                            <strong>Slide 2 &middot; CareerCoach AI Assistant</strong>
+                                            <span>career-guidance-assistant.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="My Career Path & Aptitude Test">
+                                        <img src="career-guidance-test-path.png" alt="AI-Powered Career Guidance System – My Career Path & Aptitude Test" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-user-check"></i></span>
+                                            <strong>Slide 3 &middot; Profile &amp; Aptitude Test</strong>
+                                            <span>career-guidance-test-path.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Searchable Career Library">
+                                        <img src="career-guidance-library.png" alt="AI-Powered Career Guidance System – Searchable Career Library" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-book-open"></i></span>
+                                            <strong>Slide 4 &middot; Career Library</strong>
+                                            <span>career-guidance-library.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Mentorship Program">
+                                        <img src="career-guidance-mentorship.png" alt="AI-Powered Career Guidance System – Mentorship Program" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-handshake"></i></span>
+                                            <strong>Slide 5 &middot; Mentorship Program</strong>
+                                            <span>career-guidance-mentorship.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Regulation 2021 & 2025 Textbooks">
+                                        <img src="career-guidance-textbooks.png" alt="AI-Powered Career Guidance System – Semester Textbooks & Resources" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-book"></i></span>
+                                            <strong>Slide 6 &middot; Semester Textbooks</strong>
+                                            <span>career-guidance-textbooks.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Student Feedback & Ratings">
+                                        <img src="career-guidance-feedback.png" alt="AI-Powered Career Guidance System – Student Feedback & Ratings" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-star"></i></span>
+                                            <strong>Slide 7 &middot; Feedback &amp; Ratings</strong>
+                                            <span>career-guidance-feedback.png</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="slider-btn slider-prev" aria-label="Previous slide">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </button>
+                                <button type="button" class="slider-btn slider-next" aria-label="Next slide">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+
+                                <div class="slider-meta">
+                                    <span class="slider-caption">CareerCompass Home &amp; Overview</span>
+                                    <span class="slider-counter">1 / 7</span>
+                                </div>
+                            </div>
+
+                            <div class="slider-controls">
+                                <div class="slider-dots" role="tablist" aria-label="Select slide"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                Artificial Intelligence &middot; Award Winner
+                            </span>
+
+                            <h3>AI-Powered Career Guidance System</h3>
+
+                            <p class="project-overview">
+                                An intelligent career guidance platform built to help students and
+                                graduates discover suitable career paths using their interests,
+                                academic background, and technical skills—turning uncertainty into a
+                                clear, actionable plan.
+                            </p>
+
+                            <ul class="project-highlights">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>CareerCoach AI chat assistant plus aptitude-based career path assessment.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Searchable career library covering Architecture, Engineering, CS &amp; IT, and more.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Mentorship program, Regulation 2021/2025 textbooks, and student feedback ratings.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Awarded First Prize (Title Winner) at V V Project Expo&rsquo;25.</span>
+                                </li>
+                            </ul>
+
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>AI</span>
+                                <span>Web Technologies</span>
+                            </div>
+
+                            <div class="project-achievement">
+                                <span class="achievement-text">
+                                    <i class="fa-solid fa-trophy"></i>
+                                    First Prize &middot; V V Project Expo'25 (28 Feb 2025)
+                                </span>
+                                <button type="button" class="btn-cert-link btn-cert-sm cert-trigger"
+                                    data-cert-src="project-expo-winner-2025.jpeg"
+                                    data-cert-title="V V Project Expo'25 – First Prize (Title Winner)"
+                                    data-cert-meta="V V College of Engineering · AI-Powered Career Guidance · 28 Feb 2025">
+                                    <i class="fa-solid fa-certificate"></i>
+                                    View Certificate
+                                </button>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/YOUR_USERNAME/PROJECT_1"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i>
+                                    Source Code
+                                </a>
+
+                                <a href="#" class="demo-link">
+                                    Live Demo
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article class="project-card" id="project-2">
+
+                        <div class="project-slider" data-slider="project-2" data-autoplay="5000"
+                            aria-label="Intern Performance Analyzer screenshots">
+
+                            <div class="project-number">02</div>
+
+                            <div class="slider-viewport">
+                                <div class="slider-track">
+                                    <div class="slider-slide" data-caption="Admin Performance Panel">
+                                        <img src="intern-analyzer-panel.png" alt="Intern Performance Analyzer – Admin Performance Panel" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-gauge-high"></i></span>
+                                            <strong>Slide 1 &middot; Admin Performance Panel</strong>
+                                            <span>intern-analyzer-panel.png</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Analytics Dashboard">
+                                        <img src="intern-analyzer-analytics-dashboard.svg" alt="Intern Performance Analyzer – Analytics Dashboard" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-chart-line"></i></span>
+                                            <strong>Slide 2 &middot; Analytics Dashboard</strong>
+                                            <span>intern-analyzer-analytics-dashboard.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Attendance Tracking">
+                                        <img src="intern-analyzer-attendance-tracking.svg" alt="Intern Performance Analyzer – Attendance Tracking" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-calendar-check"></i></span>
+                                            <strong>Slide 3 &middot; Attendance Tracking</strong>
+                                            <span>intern-analyzer-attendance-tracking.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Task Evaluation">
+                                        <img src="intern-analyzer-task-evaluation.svg" alt="Intern Performance Analyzer – Task Evaluation" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-list-check"></i></span>
+                                            <strong>Slide 4 &middot; Task Evaluation</strong>
+                                            <span>intern-analyzer-task-evaluation.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Skill Assessment">
+                                        <img src="intern-analyzer-skill-assessment.svg" alt="Intern Performance Analyzer – Skill Assessment" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-award"></i></span>
+                                            <strong>Slide 5 &middot; Skill Assessment</strong>
+                                            <span>intern-analyzer-skill-assessment.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Progress Reports">
+                                        <img src="intern-analyzer-progress-reports.svg" alt="Intern Performance Analyzer – Progress Reports" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-file-lines"></i></span>
+                                            <strong>Slide 6 &middot; Progress Reports</strong>
+                                            <span>intern-analyzer-progress-reports.svg</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="slider-btn slider-prev" aria-label="Previous slide">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </button>
+                                <button type="button" class="slider-btn slider-next" aria-label="Next slide">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+
+                                <div class="slider-meta">
+                                    <span class="slider-caption">Admin Performance Panel</span>
+                                    <span class="slider-counter">1 / 6</span>
+                                </div>
+                            </div>
+
+                            <div class="slider-controls">
+                                <div class="slider-dots" role="tablist" aria-label="Select slide"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                Full Stack Web Application
+                            </span>
+
+                            <h3>Intern Performance Analyzer</h3>
+
+                            <p class="project-overview">
+                                A Django-powered management and analytics platform created to
+                                centralize intern records, track daily tasks and progress, and
+                                evaluate overall internship performance with clear, data-backed
+                                insights for mentors and coordinators.
+                            </p>
+
+                            <ul class="project-highlights">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>All-in-one admin panel for interns, attendance, tasks, reviews, and leave requests.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Task assignment alerts, grading workflows, and behaviour rating tracking.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Relational MySQL schema engineered for accurate tracking and reporting.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Role-ready Django architecture with analytics dashboards and progress reports.</span>
+                                </li>
+                            </ul>
+
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>MySQL</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/YOUR_USERNAME/PROJECT_2"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i>
+                                    Source Code
+                                </a>
+
+                                <a href="#" class="demo-link">
+                                    Live Demo
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+
+                    <article class="project-card" id="project-3">
+
+                        <div class="project-slider" data-slider="project-3" data-autoplay="5500"
+                            aria-label="Medi Point Healthcare Management System screenshots">
+
+                            <div class="project-number">03</div>
+
+                            <div class="slider-viewport">
+                                <div class="slider-track">
+                                    <div class="slider-slide" data-caption="Healthcare Portal">
+                                        <img src="medi-point-healthcare-portal.svg" alt="Medi Point – Healthcare Portal" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-hospital"></i></span>
+                                            <strong>Slide 1 &middot; Healthcare Portal</strong>
+                                            <span>medi-point-healthcare-portal.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Patient Dashboard">
+                                        <img src="medi-point-patient-dashboard.svg" alt="Medi Point – Patient Dashboard" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-notes-medical"></i></span>
+                                            <strong>Slide 2 &middot; Patient Dashboard</strong>
+                                            <span>medi-point-patient-dashboard.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Doctor Schedule">
+                                        <img src="medi-point-doctor-schedule.svg" alt="Medi Point – Doctor Schedule" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-user-doctor"></i></span>
+                                            <strong>Slide 3 &middot; Doctor Schedule</strong>
+                                            <span>medi-point-doctor-schedule.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Appointment Booking">
+                                        <img src="medi-point-appointment-booking.svg" alt="Medi Point – Appointment Booking" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-calendar-check"></i></span>
+                                            <strong>Slide 4 &middot; Appointment Booking</strong>
+                                            <span>medi-point-appointment-booking.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Medical Records">
+                                        <img src="medi-point-medical-records.svg" alt="Medi Point – Medical Records" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-file-medical"></i></span>
+                                            <strong>Slide 5 &middot; Medical Records</strong>
+                                            <span>medi-point-medical-records.svg</span>
+                                        </div>
+                                    </div>
+                                    <div class="slider-slide" data-caption="Admin Panel">
+                                        <img src="medi-point-admin-panel.svg" alt="Medi Point – Admin Panel" loading="lazy">
+                                        <div class="slider-placeholder">
+                                            <span class="slider-placeholder-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+                                            <strong>Slide 6 &middot; Admin Panel</strong>
+                                            <span>medi-point-admin-panel.svg</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="slider-btn slider-prev" aria-label="Previous slide">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </button>
+                                <button type="button" class="slider-btn slider-next" aria-label="Next slide">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+
+                                <div class="slider-meta">
+                                    <span class="slider-caption">Healthcare Portal</span>
+                                    <span class="slider-counter">1 / 6</span>
+                                </div>
+                            </div>
+
+                            <div class="slider-controls">
+                                <div class="slider-dots" role="tablist" aria-label="Select slide"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                Healthcare Application
+                            </span>
+
+                            <h3>Medi Point – Healthcare Management System</h3>
+
+                            <p class="project-overview">
+                                A streamlined healthcare management platform designed to organize
+                                patient records, simplify appointment coordination, and reduce
+                                manual administrative effort across everyday clinic and hospital
+                                workflows.
+                            </p>
+
+                            <ul class="project-highlights">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Organized digital records for patients, doctors, and schedules.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Guided appointment booking and status tracking workflow.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Intuitive, accessible layout built for fast navigation.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Python-backed processing paired with clean HTML and CSS UI.</span>
+                                </li>
+                            </ul>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Python</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/YOUR_USERNAME/PROJECT_3"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i>
+                                    Source Code
+                                </a>
+
+                                <a href="#" class="demo-link">
+                                    Live Demo
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STRENGTHS SECTION ================= -->
+
+        <section class="section strengths-section" id="strengths">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">WHAT DEFINES ME</span>
+                    <h2>Personal <span>Strengths</span></h2>
+                    <p>Qualities that support my professional growth.</p>
+                </div>
+
+                <div class="strengths-grid">
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Quick Learner</h3>
+                    </div>
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                        <h3>Problem Solving</h3>
+                    </div>
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-people-group"></i>
+                        <h3>Teamwork</h3>
+                    </div>
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Communication</h3>
+                    </div>
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-clock"></i>
+                        <h3>Time Management</h3>
+                    </div>
+
+                    <div class="strength-card">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                        <h3>Adaptability</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Let's Work <span>Together</span></h2>
+                    <p>
+                        Interested in working together?
+                        Feel free to contact me.
+                    </p>
+                </div>
+
+                <div class="contact-container">
+
+                    <div class="contact-info">
+
+                        <h3>Let's Connect</h3>
+
+                        <p>
+                            I am interested in Full Stack Developer and
+                            Software Developer opportunities.
+                            Let's connect and discuss how I can contribute
+                            to your team.
+                        </p>
+
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:m.arunkrish077@gmail.com">
+                                    m.arunkrish077@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fa-brands fa-github"></i>
+                            <div>
+                                <span>GitHub</span>
+                                <a href="https://github.com/Arunkrish7788"
+                                    target="_blank" rel="noopener noreferrer">
+                                    github.com/Arunkrish7788
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <div>
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/arun-krishna-prakash-"
+                                    target="_blank" rel="noopener noreferrer">
+                                    linkedin.com/in/arun-krishna-prakash-
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <form class="contact-form" id="contactForm">
+
+                        <h3>Send Me a Message</h3>
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject"
+                                placeholder="Enter subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message"
+                                rows="5" placeholder="Write your message..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                        <p class="form-note" id="formNote" role="status" aria-live="polite">
+                            This form opens your email application.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                Arun<span>.</span>
+            </a>
+
+            <p>
+                Designed and developed by Arun Krishna Prakash M.
+            </p>
+
+            <p class="copyright">
+                &copy; <span id="currentYear"></span>
+                Arun Krishna Prakash. All Rights Reserved.
+            </p>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Certificate Preview Modal -->
+    <div class="cert-modal" id="certModal" role="dialog" aria-modal="true"
+        aria-labelledby="certModalTitle" aria-hidden="true">
+        <div class="cert-modal-backdrop" data-cert-close></div>
+        <div class="cert-modal-dialog">
+            <div class="cert-modal-header">
+                <div>
+                    <h3 id="certModalTitle">Certificate</h3>
+                    <p id="certModalMeta"></p>
+                </div>
+                <button type="button" class="cert-modal-close" data-cert-close
+                    aria-label="Close certificate preview">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="cert-modal-body">
+                <img id="certModalImg" src="" alt="Certificate preview">
+            </div>
+            <div class="cert-modal-footer">
+                <a id="certModalLink" href="#" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary">
+                    Open Full Image
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="cert-modal" id="projectLightbox" role="dialog" aria-modal="true"
+        aria-labelledby="lightboxTitle" aria-hidden="true">
+        <div class="cert-modal-backdrop" data-lightbox-close></div>
+        <div class="cert-modal-dialog project-lightbox-dialog">
+            <div class="cert-modal-header">
+                <div>
+                    <h3 id="lightboxTitle">Project Screenshot</h3>
+                    <p id="lightboxMeta">Slide 1 / 6</p>
+                </div>
+                <button type="button" class="cert-modal-close"
+                    aria-label="Close screenshot preview" data-lightbox-close>
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="cert-modal-body project-lightbox-body">
+                <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev"
+                    aria-label="Previous screenshot">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <img id="lightboxImg" src="" alt="Project screenshot">
+                <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext"
+                    aria-label="Next screenshot">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
